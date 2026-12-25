@@ -1,0 +1,21 @@
+{
+  "upload_type": "other",
+  "title": "ESAHF Monitoring Information Workflow, Synthetic Example",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Generic documentation and an illustrative workflow for aggregate entry, validation, review, correction, approval, and audit history. Contains no live database structure, staff identities, reporting values, access roles, or production endpoints.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "monitoring information system",
+    "data quality",
+    "audit trail",
+    "workflow",
+    "synthetic example"
+  ]
+}
